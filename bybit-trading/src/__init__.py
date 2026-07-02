@@ -1,0 +1,1 @@
+"""Bybit trading strategy framework."""
